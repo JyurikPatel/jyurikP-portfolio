@@ -1,1 +1,12 @@
+#include <iostream>
+using namespace std;
+
+int add( int a, int b);// prototype
+
+int main(){
+  cout << add(2, 3);
+}
+int add(int a, int b) {
+  return a + b; 
+}
 
